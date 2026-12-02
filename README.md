@@ -13,3 +13,13 @@ Android-игра на Kotlin с набором E2E UI-автотестов на 
 - **GitHub Actions** — CI для автоматического прогона тестов на эмуляторе
 
 ## Структура тестов
+```text
+app/src/androidTest/java/com/example/flappybird/
+├── MainScreen.kt          # Page Object: главное меню
+├── SkinsScreen.kt         # Page Object: экран выбора скинов
+├── SettingsScreen.kt      # Page Object: экран настроек
+├── GameScreen.kt          # Page Object: игровой экран (канвас)
+├── MainFlowTest.kt        # Сценарий: меню → скины → выбор → назад → игра
+├── SkinsFlowTest.kt       # Сценарий: открытие главного меню и скинов
+├── SettingsTest.kt        # Сценарий: настройки → сложность → назад
+└── GameTest.kt            # Сценарий: игра → тапы → назад в меню
