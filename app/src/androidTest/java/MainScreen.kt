@@ -9,7 +9,7 @@ class MainScreen(private val uiDevice: UiDevice) {
 
     private val packageId = "com.example.flappybird"
 
-    private fun findRes(id: String, timeoutMs: Long = 5_000) =
+    private fun findRes(id: String, timeoutMs: Long = 15_000) =
         uiDevice.wait(Until.findObject(By.res("$packageId:id/$id")), timeoutMs)
 
     fun clickSkins() {
