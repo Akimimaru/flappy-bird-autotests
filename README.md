@@ -2,8 +2,7 @@
 
 Android-игра на Kotlin с набором E2E UI-автотестов на **Kaspresso + UiAutomator**.
 
-[![Android UI Tests](https://github.com/Akimimaru/FlappyBird/actions/workflows/android-tests.yml/badge.svg)](https://github.com/Akimimaru/FlappyBird/actions/workflows/android-tests.yml)
-
+[![Android UI Tests](https://github.com/Akimimaru/flappy-bird-autotests/actions/workflows/android-tests.yml/badge.svg)](https://github.com/Akimimaru/flappy-bird-autotests/actions/workflows/android-tests.yml)
 ## Стек
 
 - **Kotlin**, Android SDK
